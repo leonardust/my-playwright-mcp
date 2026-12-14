@@ -37,7 +37,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@playwright/mcp": "^0.0.86",
+    "@playwright/mcp": "^0.0.87",
     "@playwright/test": "^1.66.0"
   },
   "devDependencies": {
